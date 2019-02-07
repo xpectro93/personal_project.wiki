@@ -6,6 +6,17 @@
 | username      | string     |
 | password      | string     |
 | email         | string     |
+| first_name | string |
+| last_name | string |
+
+## BLOGS
+
+| Column Name | Data Type |
+|-------------| -----------|
+|id    | integer/primary key|
+|user_id | integer |
+| title | string |
+|blog_url | string |
 
 ## POSTS
 
@@ -20,9 +31,36 @@
 | link_title | string |
 | link_url | string |
 |tag_id | integer |
-|date_created | integer |
 | like_id | integer |
 
+## TAGS
+|Column Name | Data Type |
+|------------|------------|
+|id | integer/primary key |
+| name | string |
+
+## POST_TAGS
+| Column Name | Data Type |
+|-------------|-----------|
+|tag_id | integer |
+| post_id | integer |
+
+
+## IMAGES
+
+| Column Name | Data Type |
+|------------|------------|
+| id | integer / primary key|
+|user_id | integer |
+| url | string |
+| caption | string |
+
+## POSTS_IMAGES
+
+| Column Name | Data Type |
+|------------|------------|
+| id | integer / primary key|
+| image_id | integer |
 
 
 
