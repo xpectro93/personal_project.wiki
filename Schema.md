@@ -1,4 +1,9 @@
+## USER
+
 | First Header  | Second Header |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| id            | integer/ primary key |
+| username      | string     |
+| password      | string     |
+
+
