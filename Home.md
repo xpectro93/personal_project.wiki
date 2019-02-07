@@ -2,7 +2,7 @@
 [Name is work in progress, im still thinking of a good tumblr Pun....Jacky took a good one.]
 
 
-## ###Minimum Viable Product###
+## Minimum Viable Product
 
 My website is going be a replica of Tumblr, I will attempt to implement this by using React and Javascript.
 
@@ -12,7 +12,9 @@ My website is going be a replica of Tumblr, I will attempt to implement this by 
 - Likes - Users will able to add likes to posts.
 - Follows - Users will be able to follow other users.
 
-## ###Implementation Timeline###
+## Implementation Timeline
+***
+
 
 ### Phase 1 (2 days )
 
@@ -20,6 +22,19 @@ My website is going be a replica of Tumblr, I will attempt to implement this by 
 - Complete routes
 - Fill routes with fake data
 
-### Phase 2 CRUD ( 2 days )
+### Phase 2 CRUD ( 3 days )
 
 -  Be able to create, read, update, delete a user.
+
+### Phase 3 ( 2 days )
+
+- Implement posts  
+
+###
+***
+
+
+
+***
+
+***
