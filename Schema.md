@@ -34,7 +34,7 @@
 | like_id | integer |
 
 
-##FOLLOWERS
+## FOLLOWERS
 
 | Column Name | Data Type |
 |-------------|-----------|
