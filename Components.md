@@ -1,4 +1,4 @@
-## Homepage
+##Log-in/Sign-Up
 
 * Sign_Up_form
 * Search
@@ -7,11 +7,10 @@
 ## leNav
 * Search
 * Navbar
+- NavOptions
 
 ## Make_Post
 * TypePostList
-*
-
 
 ## DashPost
 * TopInfo
@@ -25,7 +24,13 @@
 * Tags
 
 ## Recommended
-* RandUser
+* RandUsers
+
+## UserTab
+* UserOptionList
+
+## Radar
+* RandomImgByTag
 
 
 
