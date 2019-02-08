@@ -1,4 +1,6 @@
-`++ {`
+
+```
+` {`
   `currentUser: {`
     `id: 1,`
     `username: 'MsTriggerMeTimbers',`
@@ -14,4 +16,4 @@
   `[Work In Progress]`
   
 `}`
-++
+```
