@@ -69,5 +69,12 @@
 | id | integer / primary key|
 | image_id | integer |
 
+## LIKES
+
+| Column Name | Data Type |
+|------------|------------|
+|id | integer |
+|user_id | integer |
+|post_id | integer |
 
 
