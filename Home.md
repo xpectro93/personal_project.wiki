@@ -26,15 +26,13 @@ My website is going be a replica of Tumblr, I will attempt to implement this by 
 
 -  Be able to create, read, update, delete a user.
 
-### Phase 3 ( 2 days )
+### Phase 3 ( 3 days )
 
 - Implement posts  
 
-###
-***
+### Phase 4 ( 3 days )
+
+- implement 
 
 
 
-***
-
-***
