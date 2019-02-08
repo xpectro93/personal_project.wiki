@@ -77,7 +77,7 @@ api/followers/users/:id (Gets follower for a user)
 * POST
 api/followers (Adds a new follower to a user)
 
-* PATCH
+* DELETE
 api/followers/users/:id (Allows the user to unfollow another user)
 
 
