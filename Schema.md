@@ -24,13 +24,12 @@
 |id    | integer/primary key|
 | blog_id |  integer   |
 | user_id | integer |
-| username | string |
 |title | string |
 | body | text |
 | link_title | string |
 | link_url | string |
-|tag_id | integer |
-| like_id | integer |
+|post_tags_id | integer |
+|like_id | integer |
 
 
 ## FOLLOWERS
@@ -76,5 +75,7 @@
 |id | integer |
 |user_id | integer |
 |post_id | integer |
+
+
 
 
