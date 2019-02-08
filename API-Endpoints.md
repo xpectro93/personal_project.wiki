@@ -51,7 +51,7 @@ api/tags (Creates new tag)
 api/posts/tags/:id (Gets a specific post that has a specific tag id)
 
 
-4. ##Likes
+4. ## Likes
 
 * GET 
  api/likes/posts (Gets all likes on a post)
