@@ -15,9 +15,9 @@
 
 ## DashPost
 * TopInfo
-*ShowImage
-*leDetails
-*Tags
+* ShowImage
+* leDetails
+* Tags
 
 ## DiscPost
 * TopInfo
