@@ -33,6 +33,14 @@
 |tag_id | integer |
 | like_id | integer |
 
+
+##FOLLOWERS
+
+| Column Name | Data Type |
+|-------------|-----------|
+|user_id      | integer |
+|follower_id | integer|
+
 ## TAGS
 |Column Name | Data Type |
 |------------|------------|
