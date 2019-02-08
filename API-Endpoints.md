@@ -68,16 +68,16 @@ api/like/:id (Gets a specific post by id)
 
 5. ## FOLLOWERS
 
-GET
+* GET
 api/followers/users (Gets all followers for a user)
 
-GET
+* GET
 api/followers/users/:id (Gets follower for a user)
 
-POST
+* POST
 api/followers (Adds a new follower to a user)
 
-PATCH
+* PATCH
 api/followers/users/:id (Allows the user to unfollow another user)
 
 
