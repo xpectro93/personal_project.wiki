@@ -30,7 +30,7 @@
 | link_url | string |
 |post_tags_id | integer |
 |like_id | integer |
-
+| url | string | 
 
 ## FOLLOWERS
 
@@ -51,22 +51,6 @@
 |tag_id | integer |
 | post_id | integer |
 
-
-## IMAGES
-
-| Column Name | Data Type |
-|------------|------------|
-| id | integer / primary key|
-|user_id | integer |
-| url | string |
-| caption | string |
-
-## POSTS_IMAGES
-
-| Column Name | Data Type |
-|------------|------------|
-| id | integer / primary key|
-| image_id | integer |
 
 ## LIKES
 
