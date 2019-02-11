@@ -28,13 +28,28 @@ My website is going be a replica of Tumblr, I will attempt to implement this by 
 
 -  Be able to create, read, update, delete a user.
 
-### Phase 3 ( 3 days )
+### Phase 3 ( 2-3 days )
 
-- Implement posts  
+- Implement posts 
+ - - Can add posts, delete posts, and change a post
 
-### Phase 4 ( 3 days )
+### Phase 4 ( 2-3 days )
 
-- implement 
+- Tags - will add tags to posts and be able to link user to proper tag related page if they are clicked
+- - added search bar usability for tags
+
+### Phase 5 ( 1-2 days )
+
+- added likes to posts
+
+### Phase 6 ( 1-3 days ) 
+
+- added followers 
+
+### Phase 7 ( 2 days ) 
+
+- styling
+
 
 
 
