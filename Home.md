@@ -8,7 +8,7 @@
 
 My website is going be a replica of Tumblr, I will attempt to implement this by using React and Javascript.
 
-- Users - Will have a user tab and a user will be able to be create during demo.
+- Users - Will have a user tab and a user will be able to be created during demo.
 - Posts - User will be able to make posts.
 - Tags - The users posts will have tags that when clicked will take him/her to related posts.
 - Likes - Users will able to add likes to posts.
